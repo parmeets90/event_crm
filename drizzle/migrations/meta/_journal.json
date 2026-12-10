@@ -1,0 +1,202 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796819400557,
+      "tag": "0000_eventflow_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796819446191,
+      "tag": "0001_org_assets_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796820000845,
+      "tag": "0002_lead_fixes",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796820665546,
+      "tag": "0003_restrict_permission_catalogue",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796820821022,
+      "tag": "0004_event_functions_run_of_show",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796821224296,
+      "tag": "0005_fix_event_child_check",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796821995030,
+      "tag": "0006_task_dependencies_checklists",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796822642152,
+      "tag": "0007_quotations",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1796822909669,
+      "tag": "0008_quotation_rpcs_definer",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796878039223,
+      "tag": "0009_service_catalogue_packages",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796878075489,
+      "tag": "0010_catalogue_foreign_key_indexes",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796878152511,
+      "tag": "0011_catalogue_package_create_sentinel",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1796878579076,
+      "tag": "0012_payment_milestones_and_ledger",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1796879810225,
+      "tag": "0013_event_expense_ledger",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1796880253093,
+      "tag": "0014_event_contracts",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1796881323102,
+      "tag": "0015_gst_invoices_and_payment_allocation",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1796882275025,
+      "tag": "0016_vendors_and_bookings",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1796882961661,
+      "tag": "0017_inventory_warehouses_reservations",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1796885146863,
+      "tag": "0018_stock_movements",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1796885427037,
+      "tag": "0019_inventory_maintenance",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1796886566761,
+      "tag": "0020_document_center",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1796886590821,
+      "tag": "0021_documents_uploader_index",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1796886912241,
+      "tag": "0022_staff_and_assignments",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1796887528683,
+      "tag": "0023_staff_shifts_attendance",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1796887732979,
+      "tag": "0024_event_guests",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1796889288762,
+      "tag": "0025_venues_and_event_bookings",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1796890251390,
+      "tag": "0026_client_vendor_portal_links",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1796895707125,
+      "tag": "0027_task_templates",
+      "breakpoints": true
+    }
+  ]
+}
